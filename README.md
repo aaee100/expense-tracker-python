@@ -92,8 +92,8 @@ expense-tracker-python/
 │   └── totals-window.png
 ├── requirements.txt
 ├── .gitignore
-├── README.md
-└── article.md
+├── building-personal-expense-tracker-python.md
+└── README.md
 ```
 
 The two files inside `data/` are created automatically when the application runs. They contain the user's expense records and category configuration.
