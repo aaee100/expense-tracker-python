@@ -167,17 +167,17 @@ The repository is organized as follows:
 ```text
 expense-tracker-python/
 ├── expense_tracker.py
-├── README.md
-├── article.md
-├── requirements.txt
-├── .gitignore
 ├── data/
 │   ├── expenses.csv
 │   └── categories.json
-└── screenshots/
-    ├── main-window.png
-    ├── expenses-table.png
-    └── totals-window.png
+├── screenshots/
+│   ├── main-window.png
+│   ├── expenses-table.png
+│   └── totals-window.png
+├── requirements.txt
+├── .gitignore
+├── building-personal-expense-tracker-python.md
+└── README.md
 ```
 
 The application creates the `data/` directory and its files when needed. For a public portfolio, fictional sample expenses are preferable to personal financial records.
